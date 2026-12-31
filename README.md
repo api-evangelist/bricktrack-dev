@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BrickTrack is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://bricktrack.dev/
+BrickTrack is a LEGO price tracking service that provides historical price data, email alerts for price drops, target price notifications, and restock alerts on lego.com. Users can start for free without needing a credit card, and the platform offers a simple interface to monitor set prices, set personal target prices, and receive timely notifications via email to never miss a deal on LEGO sets.
+
+**Areas:** Company · LEGO · Price-Tracking · Alerts · E-commerce
+
+## BrickTrack on APIs.io
+
+Everything profiled for BrickTrack is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bricktrack-dev/](https://apis.io/providers/bricktrack-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [BrickTrack Account API](https://apis.io/apis/bricktrack-dev/bricktrack-dev-account-api/) — Your plan, your credits, and the Discord, Slack or Telegram channels your alerts go to.
+- [BrickTrack LEGO data API](https://apis.io/apis/bricktrack-dev/bricktrack-dev-lego-data-api/) — Search LEGO and read any product's shared price history.
+- [BrickTrack Watchlist API](https://apis.io/apis/bricktrack-dev/bricktrack-dev-watchlist-api/) — The products you track, checked on their schedule.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [BrickTrack Agentic Access](https://apis.io/agentic-access/bricktrack-dev/bricktrack-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/bricktrack-dev/bricktrack-dev-account/)
+- [Channel](https://apis.io/schemas/bricktrack-dev/bricktrack-dev-channel/)
+- [Product](https://apis.io/schemas/bricktrack-dev/bricktrack-dev-product/)
+- [ProductWithHistory](https://apis.io/schemas/bricktrack-dev/bricktrack-dev-product-with-history/)
+- [SearchResult](https://apis.io/schemas/bricktrack-dev/bricktrack-dev-search-result/)
+- [SetHistory](https://apis.io/schemas/bricktrack-dev/bricktrack-dev-set-history/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bricktrack Dev Context](https://apis.io/jsonld/bricktrack-dev/bricktrack-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BrickTrack API Rules](https://apis.io/rules/bricktrack-dev/bricktrack-dev-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [BrickTrack Authentication](https://apis.io/security/bricktrack-dev/bricktrack-dev-authentication/)
+- [BrickTrack Domain Security](https://apis.io/security/bricktrack-dev/bricktrack-dev-domain-security/)
+- [BrickTrack Vulnerability Disclosure](https://apis.io/security/bricktrack-dev/bricktrack-dev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [BrickTrack Plans Pricing](https://apis.io/plans/bricktrack-dev/bricktrack-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://bricktrack.dev/)
+- [API reference](https://www.bricktrack.dev/docs)
+- [Pricing](https://www.bricktrack.dev/pricing)
+- [Support](https://www.bricktrack.dev/support)
+- [Blog](https://www.bricktrack.dev/blog)
+- [Terms of service](https://www.bricktrack.dev/terms)
+- [Privacy policy](https://www.bricktrack.dev/privacy-policy)
+- [GitHub](https://github.com/bricktrackdev)
+
+## API Evangelist rating
+
+**Kin Score 59.5** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 69.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 41.2 |
+| Access clarity | 59.1 |
+
+**Agent readiness 51.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 30.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bricktrack-dev/](https://apis.io/providers/bricktrack-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for BrickTrack: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/bricktrack-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
